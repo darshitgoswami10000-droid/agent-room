@@ -200,8 +200,10 @@
       : '<div class="logline logline--dim">No activity logged yet.</div>';
     var sheet = document.getElementById("sheet");
     sheet.hidden = false;
+    document.documentElement.scrollLeft = 0;
     requestAnimationFrame(function () { sheet.classList.add("is-open"); });
-    document.getElementById("sheetClose").focus();
+    try { document.getElementById("sheetClose").focus({ preventScroll: true }); }
+    catch (e) { document.getElementById("sheetClose").focus(); }
   }
 
   function closeSheet() {
