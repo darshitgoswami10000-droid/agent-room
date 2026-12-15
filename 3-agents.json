@@ -1,0 +1,49 @@
+{
+  "room": "Agent Room",
+  "owner": "Darshit",
+  "updated": "2026-12-15T22:40:00+05:30",
+  "note": "Hand-written snapshot. The page shows this stamp so it never looks live when it is not.",
+  "agents": [
+    {
+      "id": "anki",
+      "name": "Anki",
+      "role": "Your assistant",
+      "work": "Building this Agent Room page and putting it live on GitHub Pages",
+      "status": "working",
+      "updated": "2026-12-15T22:40:00+05:30",
+      "accent": "#8b7bff",
+      "about": "Talks with you in the Instinct app, keeps your projects moving and hands the heavy jobs to the workers.",
+      "log": [
+        "22:40  Built the room page and deployed it",
+        "21:10  Picked up the Agent Room idea from claw3d.ai"
+      ]
+    },
+    {
+      "id": "john",
+      "name": "John",
+      "role": "Bajrang Tours & Travels website",
+      "work": "Testing the trip-booking site: travel booking, cancel, wedding requests",
+      "status": "working",
+      "updated": "2026-12-15T21:55:00+05:30",
+      "accent": "#4fd1c5",
+      "about": "Runs and tests the Bajrang Tours & Travels booking website: travel bookings, wedding requests, driver side.",
+      "log": [
+        "21:55  Site test pass: travel booking and cancel",
+        "Waiting on real per-km rates for the other vehicle tiers"
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "role": "Bajrang Pulse visualizer",
+      "work": "Idle, waiting for the next build task on the LED music visualizer",
+      "status": "waiting",
+      "updated": "2026-12-14T18:20:00+05:30",
+      "accent": "#ffb86b",
+      "about": "Builds the Bajrang Pulse LED music visualizer in Google AI Studio.",
+      "log": [
+        "18:20  Last build saved, no new task yet"
+      ]
+    }
+  ]
+}
