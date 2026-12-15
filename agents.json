@@ -1,7 +1,7 @@
 {
   "room": "Agent Room",
   "owner": "Darshit",
-  "updated": "2026-12-15T22:40:00+05:30",
+  "updated": "2026-12-15T22:30:00+05:30",
   "note": "Hand-written snapshot. The page shows this stamp so it never looks live when it is not.",
   "agents": [
     {
@@ -10,11 +10,11 @@
       "role": "Your assistant",
       "work": "Building this Agent Room page and putting it live on GitHub Pages",
       "status": "working",
-      "updated": "2026-12-15T22:40:00+05:30",
+      "updated": "2026-12-15T22:30:00+05:30",
       "accent": "#8b7bff",
       "about": "Talks with you in the Instinct app, keeps your projects moving and hands the heavy jobs to the workers.",
       "log": [
-        "22:40  Built the room page and deployed it",
+        "22:30  Built the room page and put it live on GitHub Pages",
         "21:10  Picked up the Agent Room idea from claw3d.ai"
       ]
     },
